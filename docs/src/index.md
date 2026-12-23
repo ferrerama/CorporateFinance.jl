@@ -54,6 +54,11 @@ dcf_sensitivity(fcf; waccs = [0.09, 0.10, 0.11], gs = [0.015, 0.02, 0.025])
 equity_value(ev = r.enterprise_value, debt = 200_000, cash = 30_000)
 ```
 
+## Applications
+
+- [A valuation report in LaTeX](https://github.com/ferrerama/juliaTex/tree/main/example), with juliatex.
+- [A live valuation in Excel](https://ferrerama.github.io/LiveExcel.jl/dev/examples/), with LiveExcel.jl.
+
 ## Not covered by this package
 
 Present value, NPV, IRR and payback are already provided by

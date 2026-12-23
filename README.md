@@ -71,6 +71,12 @@ equity = equity_value(ev = r.enterprise_value, debt = 200_000, cash = 30_000)
 An application of CorporateFinance.jl combined with LaTeX through [juliatex](https://github.com/ferrerama/juliaTex): the valuation above written as a [LaTeX report](https://github.com/ferrerama/juliaTex/tree/main/example) whose code runs when the document is compiled.
 It covers the cost of capital, the DCF, a valuation bridge and a sensitivity table; see the resulting [PDF](https://github.com/ferrerama/juliaTex/blob/main/example/analysis.pdf) or its [Markdown version](https://github.com/ferrerama/juliaTex/blob/main/example/analysis.md).
 
+## Application: a live valuation in Excel
+
+CorporateFinance.jl can also work behind an Excel sheet through [LiveExcel.jl](https://github.com/ferrerama/LiveExcel.jl).
+The [valuation example](https://github.com/ferrerama/LiveExcel.jl/blob/main/examples/valuation.jl) keeps the assumptions in Excel and calls `capm`, `wacc`, `dcf_valuation`, `equity_value` and `dcf_sensitivity` every time one of them changes.
+It needs Windows and Excel; CorporateFinance.jl itself runs on any system.
+
 ## Running the tests
 
 ```julia

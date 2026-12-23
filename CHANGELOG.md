@@ -5,6 +5,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Documentation
+
+- Link to a live valuation in Excel with [LiveExcel.jl](https://github.com/ferrerama/LiveExcel.jl).
+
 ## [0.1.0] - 2026-10-11
 
 First tagged release.
